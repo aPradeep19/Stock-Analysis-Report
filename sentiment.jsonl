@@ -97,3 +97,14 @@
 {"date": "2026-12-09", "symbol": "NOW", "score": 0.226, "label": "Mixed", "relevant": 4, "session": "pre-market", "last_close": 86.17, "price": 84.9}
 {"date": "2026-12-09", "symbol": "GOOGL", "score": 0.181, "label": "Mixed", "relevant": 5, "session": "pre-market", "last_close": 284.55, "price": 284.91}
 {"date": "2026-12-09", "symbol": "GEV", "score": 0.19, "label": "Mixed", "relevant": 7, "session": "pre-market", "last_close": 739.55, "price": 735.1042}
+{"date": "2026-12-10", "symbol": "NBIS", "score": -0.323, "label": "Bearish", "relevant": 6, "session": "pre-market", "last_close": 100.11, "price": 96.2708}
+{"date": "2026-12-10", "symbol": "MRVL", "score": -0.029, "label": "Neutral", "relevant": 5, "session": "pre-market", "last_close": 153.88, "price": 150.37}
+{"date": "2026-12-10", "symbol": "NVDA", "score": -0.308, "label": "Bearish", "relevant": 3, "session": "pre-market", "last_close": 132.82, "price": 131.3303}
+{"date": "2026-12-10", "symbol": "SNDK", "score": 0.628, "label": "Bullish", "relevant": 3, "session": "pre-market", "last_close": 93.42, "price": 90.53}
+{"date": "2026-12-10", "symbol": "MU", "score": -0.321, "label": "Bearish", "relevant": 4, "session": "pre-market", "last_close": 739.08, "price": 723.75}
+{"date": "2026-12-10", "symbol": "SLS", "score": -0.045, "label": "Mixed", "relevant": 10, "session": "pre-market", "last_close": 17.62, "price": 17.3502}
+{"date": "2026-12-10", "symbol": "RDDT", "score": -0.154, "label": "Mixed", "relevant": 8, "session": "pre-market", "last_close": 96.29, "price": 94.55}
+{"date": "2026-12-10", "symbol": "RZLV", "score": 0.924, "label": "Bullish", "relevant": 3, "session": "pre-market", "last_close": 1.15, "price": 1.12}
+{"date": "2026-12-10", "symbol": "NOW", "score": -0.688, "label": "Bearish", "relevant": 8, "session": "pre-market", "last_close": 83.98, "price": 83.2262}
+{"date": "2026-12-10", "symbol": "GOOGL", "score": 0.133, "label": "Mixed", "relevant": 6, "session": "pre-market", "last_close": 282.54, "price": 279.15}
+{"date": "2026-12-10", "symbol": "GEV", "score": -0.376, "label": "Bearish", "relevant": 5, "session": "pre-market", "last_close": 741.49, "price": 718.0}
